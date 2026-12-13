@@ -38,4 +38,4 @@ They were measured at 60 Hz; this study assumes the same values for a 50 Hz unit
 - Mehmet Cihan GÜNEŞ
 - Melih AYDIN
 
-Video: (YouTube link)
+Video: https://youtu.be/6s_D_Un88Vc
