@@ -35,7 +35,7 @@ Published values from King Fahd University of Petroleum & Minerals, EE 306, Home
 They were measured at 60 Hz; this study assumes the same values for a 50 Hz unit.
 
 ## Authors
-- Mehmet Cihan GÜNEŞ
-- Melih AYDIN
+- 230702016 Mehmet Cihan GÜNEŞ
+- 230702019 Melih AYDIN
 
 Video: https://youtu.be/6s_D_Un88Vc
